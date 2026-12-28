@@ -1,0 +1,4 @@
+interface:
+  display_name: "镜头手记"
+  short_description: "拆解参考片，给出轻量拍摄建议，用实拍比选剪法并记录剪辑与复盘"
+  default_prompt: "请用 $shot-notes 读取我的本地手记，根据这次的拍摄场景或实拍素材提出可执行的创作建议。"
